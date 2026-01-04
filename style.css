@@ -1,0 +1,67 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body{background-color: rgb(234, 211, 180);
+
+}
+.header{
+  background-color: rgba(14, 122, 216, 0.395);
+  padding: 20px 40px;
+  display: flex;
+  text-align: center;
+  justify-content: space-between;
+  border-radius: 20px;
+  margin: 10px;
+  background-image:url(images/WhatsApp\ Image\ 2025-12-26\ at\ 6.54.52\ AM.jpeg);
+
+}
+.logo{
+  font-size: 25px;
+  font-weight: 30;
+}
+.nava a{
+  margin: 0px 5px;
+  text-decoration: none;
+  gap: 5px;
+
+}
+.nava a:hover{
+  background-color: red;
+  font-weight: 30;
+  border-radius: 5px;
+}
+.hero{
+  background-color: rgb(122, 122, 210);
+  margin: 10px;
+  border-radius: 20px;
+  padding: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-image: url(images/WhatsApp\ Image\ 2025-12-26\ at\ 6.54.52\ AM.jpeg);
+  
+}
+.hero-left{
+  width: 50%;
+  margin-right: 10px;
+}
+.btn{
+  background-color: rgb(199, 199, 34);
+  text-decoration: none;
+  border: 3 solid rgb(203, 235, 138);
+  border-radius: 3px;
+  padding: 2px;
+  margin-top: 7px;
+}
+.btn a:hover{
+  color: coral;
+  background-color: crimson;
+}
+.hero-right{
+  border: 6px solid rgb(37, 29, 10);
+  border-radius: 10px;
+  
+  
+}
